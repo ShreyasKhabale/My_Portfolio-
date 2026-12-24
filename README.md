@@ -1,5 +1,7 @@
 # Personal Developer Portfolio
 
+![Developer portfolio banner](docs/assets/portfolio-banner.svg)
+
 A responsive, dark-themed developer portfolio built with React and TypeScript. It presents project work, technical interests, skills, hackathon participation, development journey, GitHub activity, and contact links in one interactive site.
 
 ## Overview
@@ -142,6 +144,10 @@ No deployment provider is assumed by this README. Set the correct base path and 
 - Keep API keys and private credentials out of client-side code and Git history.
 - Review profile links, contact information, project statuses, and team credits before publishing.
 - Run the production build after changing image paths or Vite configuration.
+
+## Visual assets and demo captures
+
+The banner above is original portfolio artwork, not a screenshot of the deployed website. The repository contains visual assets used by the interface, but no verified browser capture or recorded walkthrough is currently committed. A real browser screenshot or short walkthrough can be added after the deployed site is reachable and checked.
 
 ## License
 
