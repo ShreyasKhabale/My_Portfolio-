@@ -102,6 +102,7 @@ The production output is written to dist/.
 
 ```text
 .
+├── docs/assets/           # Project banner artwork
 ├── public/                 # Public static assets
 ├── src/
 │   ├── assets/images/      # Portfolio and project visuals
