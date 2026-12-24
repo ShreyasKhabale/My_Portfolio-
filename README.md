@@ -34,7 +34,7 @@ The project content and profile details are centralized in src/data/portfolioDat
 
 ## Architecture
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     Main["src/main.tsx"] --> App["src/App.tsx"]
     App --> Nav["Navbar + Hero"]
@@ -47,7 +47,7 @@ flowchart TD
     Data --> Contact
     Assets["src/assets/images"] --> Work
     Assets --> Nav
-\`\`\`
+```
 
 ## Run locally
 
@@ -59,46 +59,46 @@ flowchart TD
 
 ### 1. Clone the repository
 
-\`\`\`bash
+```bash
 git clone https://github.com/ShreyasKhabale/My_Portfolio-.git
 cd My_Portfolio-
-\`\`\`
+```
 
 ### 2. Install dependencies
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 The repository includes a bun.lock file, so Bun can also be used if preferred:
 
-\`\`\`bash
+```bash
 bun install
-\`\`\`
+```
 
 Use one package manager consistently and avoid mixing lockfiles/install commands in the same working copy.
 
 ### 3. Start the development server
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 The Vite development server is configured for port 3000 and listens on all interfaces. Open http://localhost:3000.
 
 ### 4. Production build
 
-\`\`\`bash
+```bash
 npm run lint
 npm run build
 npm run preview
-\`\`\`
+```
 
 The production output is written to dist/.
 
 ## Project structure
 
-\`\`\`text
+```text
 .
 ├── public/                 # Public static assets
 ├── src/
@@ -115,7 +115,7 @@ The production output is written to dist/.
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
-\`\`\`
+```
 
 ## Updating portfolio content
 
