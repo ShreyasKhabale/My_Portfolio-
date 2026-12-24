@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+  <title id="title">Shreyas Khabale — developer portfolio</title>
+  <desc id="desc">A dark, minimal developer portfolio banner with cyan circuit paths, a geometric SK monogram, and concise profile details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060B16"/><stop offset=".55" stop-color="#0B1425"/><stop offset="1" stop-color="#101B32"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#0E7490" stop-opacity=".34"/><stop offset="1" stop-color="#0E7490" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="1230" cy="190" r="350" fill="url(#halo)"/>
+  <g opacity=".18" stroke="#38BDF8" fill="none">
+    <path d="M650 30H1550M650 80H1550M650 130H1550M650 180H1550M650 230H1550M650 280H1550M650 330H1550M650 380H1550M650 430H1550"/>
+    <path d="M700 0V480M780 0V480M860 0V480M940 0V480M1020 0V480M1100 0V480M1180 0V480M1260 0V480M1340 0V480M1420 0V480M1500 0V480"/>
+  </g>
+  <g fill="none" stroke="#22D3EE" stroke-width="3" opacity=".55">
+    <path d="M740 380H900V320H1040V260H1200V200H1370V135H1600"/>
+    <path d="M850 0V90H970V150H1120V210H1260V270H1420V335H1600"/>
+  </g>
+  <g fill="#67E8F9"><circle cx="900" cy="320" r="6"/><circle cx="1040" cy="260" r="6"/><circle cx="1200" cy="200" r="6"/><circle cx="1370" cy="135" r="6"/><circle cx="970" cy="150" r="6"/><circle cx="1120" cy="210" r="6"/><circle cx="1260" cy="270" r="6"/></g>
+  <g transform="translate(135 90)">
+    <path d="M150 0 275 72 275 218 150 290 25 218 25 72Z" fill="#0B1D32" stroke="#164E63" stroke-width="3"/>
+    <path d="M78 95 150 55 220 95 220 125 150 165 110 142 110 172 150 194 250 137 250 105 150 48 50 105 50 218 150 274 250 218 250 185 220 202 150 242 78 202Z" fill="url(#cyan)"/>
+    <path d="M150 110 188 132 150 154 112 132Z" fill="#06111F"/>
+  </g>
+  <g transform="translate(500 165)">
+    <text x="0" y="0" fill="#F8FAFC" font-family="Inter,Arial,sans-serif" font-size="66" font-weight="750">Shreyas <tspan fill="#22D3EE">Khabale</tspan></text>
+    <text x="4" y="56" fill="#BFDBFE" font-family="Inter,Arial,sans-serif" font-size="23" letter-spacing="2">B.TECH INFORMATION TECHNOLOGY · MITAOE</text>
+    <text x="4" y="112" fill="#CBD5E1" font-family="Inter,Arial,sans-serif" font-size="25">Software development · Applied AI · Android · Full stack</text>
+    <path d="M4 148H690" stroke="#164E63" stroke-width="2"/>
+    <text x="4" y="194" fill="#67E8F9" font-family="Inter,Arial,sans-serif" font-size="18" letter-spacing="4">BUILD WITH PURPOSE. LEARN BY SHIPPING.</text>
+  </g>
+  <g transform="translate(1310 175)" fill="none" stroke="#67E8F9" stroke-width="3">
+    <rect x="0" y="0" width="190" height="128" rx="18" fill="#0B1B2B" stroke="#164E63"/>
+    <path d="M30 42 15 64 30 86M62 42 77 64 62 86M98 86 126 42M146 42H168M146 64H168M146 86H168" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="1530" y="445" text-anchor="end" fill="#64748B" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="2">PERSONAL PORTFOLIO · PROJECT OVERVIEW</text>
+</svg>
