@@ -2,27 +2,25 @@
 
 ![Developer portfolio banner](docs/assets/portfolio-banner.svg)
 
-A responsive, dark-themed developer portfolio built with React and TypeScript. It presents project work, technical interests, skills, hackathon participation, development journey, GitHub activity, and contact links in one interactive site.
+A responsive portfolio website built with React and TypeScript. It brings together a developer introduction, skills, selected projects, hackathon activity, learning milestones, GitHub presence, and contact information.
 
 ## Overview
 
-This repository contains the frontend source for the portfolio of **Shreyas Bajeerao Khabale**, a second-year B.Tech Information Technology student at MIT Academy of Engineering (MITAOE).
-
-The content is maintained in structured TypeScript data, while the interface is composed from reusable React components. The visual direction uses a dark interface, animated accents, and a cyan-forward visual language.
+This repository contains the frontend source for a personal developer portfolio. The interface uses a dark visual theme, animated elements, and a cyan-forward accent system. Portfolio content is maintained separately from the page composition so profile and project details can be updated without rebuilding each section manually.
 
 ## Portfolio sections
 
-- **Hero:** profile introduction, headline, and primary actions.
-- **About:** academic context, engineering interests, and approach to building software.
-- **Skills:** categorized technical skills and tools.
-- **Projects:** selected work, descriptions, technologies, and links where available.
+- **Hero:** introduction, headline, and primary actions.
+- **About:** academic background and engineering interests.
+- **Skills:** grouped technologies and tools.
+- **Projects:** selected work, summaries, and available links.
 - **Hackathons:** participation and recorded outcomes.
-- **Journey:** learning and project-development milestones.
-- **GitHub showcase:** repository/profile-oriented presentation.
-- **Contact:** professional contact and external profile links.
+- **Journey:** development and learning milestones.
+- **GitHub showcase:** repository-focused content.
+- **Contact:** professional links and contact options.
 - **Resume modal:** in-site resume presentation.
 
-The project content and profile details are centralized in src/data/portfolioData.ts.
+The main portfolio content is centralized in src/data/portfolioData.ts.
 
 ## Technology stack
 
@@ -32,123 +30,101 @@ The project content and profile details are centralized in src/data/portfolioDat
 - Tailwind CSS v4
 - Motion for interface animation
 - Lucide React for icons
-- Google GenAI SDK dependency (availability of a particular AI feature depends on its implementation and runtime configuration)
+- Google GenAI SDK dependency for AI-related integration where implemented and configured
 
-## Architecture
-
-```mermaid
-flowchart TD
-    Main["src/main.tsx"] --> App["src/App.tsx"]
-    App --> Nav["Navbar + Hero"]
-    App --> Profile["About + Skills + Journey"]
-    App --> Work["Projects + Hackathons + GitHub showcase"]
-    App --> Contact["Contact + Footer"]
-    App --> Resume["Resume modal"]
-    Data["src/data/portfolioData.ts"] --> Profile
-    Data --> Work
-    Data --> Contact
-    Assets["src/assets/images"] --> Work
-    Assets --> Nav
-```
+The presence of an SDK dependency does not mean every page or interaction requires a live AI request.
 
 ## Run locally
 
 ### Requirements
 
-- Node.js 22 recommended.
-- npm.
+- Node.js 22.12 or later is recommended for the current Vite toolchain.
+- npm or Bun.
 - Git.
 
-### 1. Clone the repository
+### Clone and install
 
-```bash
+~~~bash
 git clone https://github.com/ShreyasKhabale/My_Portfolio-.git
 cd My_Portfolio-
-```
-
-### 2. Install dependencies
-
-```bash
 npm install
-```
+~~~
 
-The repository includes a bun.lock file, so Bun can also be used if preferred:
+Bun can also be used with the repository's Bun lockfile:
 
-```bash
+~~~bash
 bun install
-```
+~~~
 
-Use one package manager consistently and avoid mixing lockfiles/install commands in the same working copy.
+Use one package manager consistently in a working copy rather than mixing package managers and lockfiles.
 
-### 3. Start the development server
+### Development server
 
-```bash
+~~~bash
 npm run dev
-```
+~~~
 
 The Vite development server is configured for port 3000 and listens on all interfaces. Open http://localhost:3000.
 
-### 4. Production build
+### Checks and production build
 
-```bash
+~~~bash
 npm run lint
 npm run build
 npm run preview
-```
+~~~
 
-The production output is written to dist/.
+The production build is written to dist/.
 
 ## Project structure
 
-```text
+~~~text
 .
-├── docs/assets/           # Project banner artwork
-├── public/                 # Public static assets
+├── docs/assets/              # Portfolio banner artwork
+├── public/                   # Public static assets
 ├── src/
-│   ├── assets/images/      # Portfolio and project visuals
-│   ├── components/         # Page sections and reusable UI
-│   │   └── ui/             # Animation and visual primitives
+│   ├── assets/images/        # Portfolio and project visuals
+│   ├── components/           # Page sections and reusable UI
+│   │   └── ui/               # Shared interface primitives
 │   ├── data/
-│   │   └── portfolioData.ts
+│   │   └── portfolioData.ts  # Profile, skills, projects and milestones
 │   ├── lib/
-│   ├── App.tsx             # Page composition and modal state
+│   ├── App.tsx
 │   ├── index.css
 │   └── main.tsx
 ├── index.html
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
-```
+~~~
 
-## Updating portfolio content
+## Updating content
 
-Most profile, skills, projects, achievements, and journey content is defined in src/data/portfolioData.ts.
+When changing profile or project information:
 
-When adding or updating a project:
+1. Update the relevant entry in src/data/portfolioData.ts.
+2. Add or replace project imagery under src/assets/images/ when needed.
+3. Use only working public repository and demo links.
+4. Preserve accurate team attribution for collaborative work.
+5. Distinguish completed features from planned or experimental features.
+6. Run the production build after changing asset paths or Vite configuration.
 
-1. Update the relevant project entry and its technology list.
-2. Add a visual under src/assets/images/ if a project image is needed.
-3. Use a valid public repository or live-demo URL; omit links that are not ready.
-4. Keep team attribution accurate for collaborative projects.
-5. Do not describe planned functionality as shipped functionality.
-
-The Vite configuration includes a build hook that copies src/assets into the production output because some project image paths are root-relative. Preserve this behaviour unless the asset paths are migrated and verified.
+The Vite configuration includes asset-copy behaviour for the current image path conventions. Preserve or deliberately replace that behaviour when reorganizing assets.
 
 ## Deployment
 
-This is a Vite frontend. It can be deployed to a static hosting provider that supports SPA fallback routing. Configure the build command as npm run build and the output directory as dist.
+This is a Vite frontend and can be deployed to static hosting that supports the application's routing and asset paths. Use npm run build and publish the dist/ directory. Configure the correct base path and SPA fallback rules for the selected host.
 
-No deployment provider is assumed by this README. Set the correct base path and SPA rewrite rules for the host you choose.
+## Security and maintenance
 
-## Notes
+- Do not commit API keys, private credentials, or local environment files.
+- Keep external profile links and contact details current.
+- Avoid publishing private project URLs or personal information that should not be public.
+- Recheck all demo links before presenting the portfolio.
 
-- Keep API keys and private credentials out of client-side code and Git history.
-- Review profile links, contact information, project statuses, and team credits before publishing.
-- Run the production build after changing image paths or Vite configuration.
+## Visual assets
 
-## Visual assets and demo captures
-
-The banner above is original portfolio artwork, not a screenshot of the deployed website. The repository contains visual assets used by the interface, but no verified browser capture or recorded walkthrough is currently committed. A real browser screenshot or short walkthrough can be added after the deployed site is reachable and checked.
+The repository banner is illustrative artwork, not a screenshot of the running site. Add real browser captures only after checking the current deployed build.
 
 ## License
 
